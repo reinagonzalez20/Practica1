@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi segunda pagina</title>
+</head>
+<body>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial,sans-serif;
+            line-height: 1,5;
+        }
+
+        header, nav,main,footer{
+            padding: 15px;
+        }
+        header {
+            background-color: darkblue;
+            color: white;
+        }
+        nav {
+            background-color: blanchedalmond;
+        }
+        footer {
+            background: blue;
+            color: aliceblue;
+            text-align: center;
+        }
+        /*Grid de dos columnas*/
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            padding: 15px;
+        }
+
+        .caja {
+            background-color: blueviolet;
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+        /* En pantallas pequeñas: 1 columna */
+        @media (max-widht: 700px) {
+            .grid{
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        nav a { margin-right: 10px; 
+            text-decoration: none;
+             color: antiquewhite;}
+    </style>
+
+    <header>
+      <h1>Mi web responsive (Grid)</h1>
+      <p>Ejemplo simple usando grid</p>
+    </header>
+    
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Blog</a>
+        <a href="#">Acerca</a>
+    </nav>
+
+    <main>
+        <div class="grid">
+        <article class="caja">
+        <h2>Articulo 1</h2>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit blanditiis <p>
+        </p> iste quasi facere, maiores porro consequuntur aperiam corporis possimus sapiente optio recusandae esse. Quos eum mollitia nulla fugit expedita reprehenderit.</p>
+        </article>
+
+        <article class="caja">
+            <h2>Articulo 2</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum eos numquam odio maiores rerum tempore<p>
+            </p> officiis quas fugiat labore! Labore at laborum earum impedit quia ut a atque totam voluptatum.</p>
+        </article>
+     </div>
+    </main>
+
+    <footer>
+        <p>Footer - ejemplo con grid</p>
+    </footer>
+
+</body>
+</html>

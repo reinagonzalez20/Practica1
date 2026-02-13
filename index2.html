@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primer pagina web, responsive</title>
+</head>
+<body>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 15px;
+            text-align: center;
+
+        }
+        header, nav, main, footer{
+            padding: 15px;
+        }
+        header {background-color: black;
+            color:white;
+            
+        }
+        nav{
+            background-color: rgb(165, 201, 233);
+        }
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+        /*contenedor principal*/
+        .contenedor{
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+            box-shadow: 50px;
+            
+        }
+        .col {
+            background: beige;
+            padding: 15px;
+            flex: 1;
+            box-shadow: 0px 9px 9px 0px gray;
+            
+        }
+
+        @media (max-width: 700px) {
+            .contenedor {
+                flex-direction: column; }
+        }
+
+        nav a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: black;
+            
+        }
+        nav a:hover {
+              text-decoration: underline;
+              background-color: hotpink;
+        }
+        .img {
+            max-width: 100px;
+            height: auto;
+            display: block;
+        }
+
+    </style>
+    <header>
+        <h1>Mi web responsive Alexandra</h1>
+        <p>ejemplo simpre para entender responsive</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicio</a>
+        <a href="#">contactos</a>
+    </nav>
+
+    <main>
+        <div class="contenedor">
+            <section class="col">
+            <h2>Section 1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni repudiandae necessitatibus quisquam.<p> 
+            </p>hic, alias modi error sed. Voluptate laudantium odit officia omnis molestiae nisi, aliquid dolore, aliquam explicabo error magni!</p>
+            <img src="https://globalgrasshopper.com/wp-content/uploads/2014/05/Borneo-Sunset-640x480.jpg" width="200px" height="200px">
+           </section>
+
+           <section class="col">
+            <h2>Secction2 </h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos soluta dolores, aliquid vel commodi labore <p>
+            </p> molestias laudantium laboriosam dolorem amet. Expedita omnis incidunt a fugit nesciunt hic itaque animi ullam?</p>
+            <img src="https://essextreebrothers.co.uk/wp-content/uploads/2019/08/chelmsford-oak-tree-.jpg" width="200px" height="200px">
+
+         </section>
+         <section class="col">
+            <h2>Seccion3</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni repudiandae necessitatibus quisquam.<p> 
+            </p>hic, alias modi error sed. Voluptate laudantium odit officia omnis molestiae nisi, aliquid dolore, aliquam explicabo error magni!</p>
+            <img src="https://essextreebrothers.co.uk/wp-content/uploads/2019/08/chelmsford-oak-tree-.jpg" width="200px" height="200px">
+         </section>
+
+         <section class="col">
+            <h2>Seccion 4 </h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni repudiandae necessitatibus quisquam.<p> 
+            </p>hic, alias modi error sed. Voluptate laudantium odit officia omnis molestiae nisi, aliquid dolore, aliquam explicabo error magni!</p>
+            <img src="https://essextreebrothers.co.uk/wp-content/uploads/2019/08/chelmsford-oak-tree-.jpg" width="200px" height="200px">
+         </section>
+
+         <section class="col">
+            <h2>Seccion 5</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni repudiandae necessitatibus quisquam.<p> 
+            </p>hic, alias modi error sed. Voluptate laudantium odit officia omnis molestiae nisi, aliquid dolore, aliquam explicabo error magni!</p>
+            <img src="https://essextreebrothers.co.uk/wp-content/uploads/2019/08/chelmsford-oak-tree-.jpg" width="200px" height="200px">
+         </section>
+
+         <section class="col">
+            <h2>Seccion 6</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni repudiandae necessitatibus quisquam.<p> 
+            </p>hic, alias modi error sed. Voluptate laudantium odit officia omnis molestiae nisi, aliquid dolore, aliquam explicabo error magni!</p>
+            <img src="https://essextreebrothers.co.uk/wp-content/uploads/2019/08/chelmsford-oak-tree-.jpg" width="200px" height="200px">
+         </section>
+
+         <section class="col">
+            <h2>Seccion 7</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni repudiandae necessitatibus quisquam.<p> 
+            </p>hic, alias modi error sed. Voluptate laudantium odit officia omnis molestiae nisi, aliquid dolore, aliquam explicabo error magni!</p>
+            <img src="https://essextreebrothers.co.uk/wp-content/uploads/2019/08/chelmsford-oak-tree-.jpg" width="200px" height="200px">
+         </section>
+
+            </div>
+    </main>
+
+    <footer>
+        <p> 2026 - ejemplo sencillo</p>
+    </footer>
+</body>
+</html>
